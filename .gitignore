@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Editor / tooling — every dot-directory
+.*/
+!.github/
